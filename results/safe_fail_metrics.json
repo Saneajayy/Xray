@@ -1,0 +1,11 @@
+{
+    "threshold": 0.99,
+    "total_predictions": 2816,
+    "accepted": 2368,
+    "rejected": 448,
+    "accepted_accuracy": 1.0,
+    "coverage": 0.8409090909090909,
+    "incorrect_accepted": 0,
+    "incorrect_rejected": 11,
+    "correct_rejected": 437
+}

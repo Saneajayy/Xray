@@ -1,0 +1,13 @@
+{
+    "external_images": 704,
+    "total_predictions": 2816,
+    "correct_predictions": 2805,
+    "incorrect_predictions": 11,
+    "external_accuracy": 0.99609375,
+    "per_rotation_accuracy": {
+        "0_degrees": 1.0,
+        "90_degrees": 1.0,
+        "180_degrees": 0.9943181818181818,
+        "270_degrees": 0.9900568181818182
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "test_images": 891,
+    "total_predictions": 3564,
+    "correct_predictions": 3564,
+    "incorrect_predictions": 0,
+    "test_accuracy": 1.0,
+    "per_rotation_accuracy": {
+        "0_degrees": 1.0,
+        "90_degrees": 1.0,
+        "180_degrees": 1.0,
+        "270_degrees": 1.0
+    }
+}

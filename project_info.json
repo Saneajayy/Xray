@@ -1,0 +1,16 @@
+{
+    "project": "Chest X-ray Auto-Rotation",
+    "architecture": "ResNet18",
+    "epochs": 6,
+    "best_validation_accuracy": 1.0,
+    "internal_test_accuracy": 1.0,
+    "external_test_accuracy": 0.99609375,
+    "confidence_threshold": 0.99,
+    "rotation_classes": [
+        0,
+        90,
+        180,
+        270
+    ],
+    "clinical_validation": false
+}
